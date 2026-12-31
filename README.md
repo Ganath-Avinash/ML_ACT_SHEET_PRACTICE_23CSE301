@@ -1,111 +1,29 @@
-# Machine Learning Lab
+# Machine Learning lab
 
-This repository contains the laboratory experiments, implementations,
-datasets, and notebooks completed as part of the **Machine Learning
-Laboratory** course. It provides practical implementations of
-fundamental Machine Learning algorithms, model evaluation techniques,
-and dimensionality reduction methods.
+**One notebook per idea: train it, test it, look at the result.** Course 23CSE301, in Python with scikit-learn.
 
-------------------------------------------------------------------------
+| Folder | Method | Data | Result on held-out data |
+|---|---|---|---|
+| `5_Linear Regression` | Linear regression | Salaries; Chicago taxi fares | Taxi: R² 0.98 |
+| `6_Logistic_Regression` | Logistic regression | Diabetes | 79.9% accuracy |
+| `7_Decision_Trees` | Decision tree | Diabetes; social network ads | 72.7%; 83.8% |
+| `8_SVM` | Support vector machine | Diabetes; a tiny example | 79.7% on diabetes |
+| `9_K_Nearest_Neighbour` | K-nearest neighbours | `data.csv`; a tiny example | 95.9% on `data.csv` |
+| `10_K_Means` | K-means | Amazon customers; image compression | |
+| `11_PCA` | Principal component analysis | Built-in data | |
+| `12_Random_Forest` | Random forest | `data.csv`; fruits | 98.8%; 96.7% |
 
-## Repository Contents
+Accuracy alone can mislead when one class is rare, as in the diabetes data. Read it with the other scores in each notebook. The tiny examples have only a few test rows, so their scores mean nothing.
 
-### Introduction to Machine Learning
+Folders 1 to 4 are reading material: the curriculum, an introduction, evaluation metrics and approaches.
 
-Fundamentals of Machine Learning, learning paradigms, applications,
-advantages, limitations, and the standard machine learning workflow.
+## Run it
 
-### Evaluation Metrics
-
-Implementation and understanding of: - Confusion Matrix - Accuracy -
-Precision - Recall - F1-Score - Specificity - ROC-AUC
-
-### Linear Regression
-
-Regression model for predicting continuous values, including model
-assumptions, training, evaluation, and visualization.
-
-### Logistic Regression
-
-Binary classification using logistic regression, sigmoid function,
-probability estimation, prediction, and performance evaluation.
-
-### Decision Tree Classifier
-
-Tree-based supervised learning using entropy-based splitting for
-classification problems.
-
-### Support Vector Machine (SVM)
-
-Classification using linear and non-linear kernels with feature scaling
-and model evaluation.
-
-### K-Nearest Neighbors (KNN)
-
-Distance-based classification algorithm using nearest-neighbor voting.
-
-### K-Means Clustering
-
-Unsupervised clustering algorithm for grouping similar data points using
-centroid optimization.
-
-### Principal Component Analysis (PCA)
-
-Dimensionality reduction through feature extraction and visualization of
-high-dimensional datasets.
-
-### Random Forest
-
-Ensemble learning algorithm using multiple decision trees for robust
-classification.
-
-------------------------------------------------------------------------
-
-## Repository Structure
-
-```text
-Machine-Learning-Lab/
-│
-├── 01_Curriculum/
-├── 02_Introduction_to_Machine_Learning/
-├── 03_Evaluation_Metrics/
-├── 04_Approach/
-├── 05_Linear_Regression/
-├── 06_Logistic_Regression/
-├── 07_Decision_Tree_Classifier/
-├── 08_Support_Vector_Machines/
-├── 09_K_Nearest_Neighbors/
-├── 10_K_Means_Clustering/
-├── 11_Principal_Component_Analysis/
-├── 12_Random_Forests/
-│
-└── README.md
+```bash
+pip install numpy pandas scikit-learn matplotlib seaborn pillow jupyter
+jupyter notebook
 ```
 
-------------------------------------------------------------------------
+Some notebooks look for their data file next to them. If one can't find it, copy it from the `Data` or `Dataset` folder.
 
-## Technologies Used
-
--   Python
--   NumPy
--   Pandas
--   Matplotlib
--   Scikit-learn
--   Jupyter Notebook
-
-------------------------------------------------------------------------
-
-## Learning Outcomes
-
--   Understand the Machine Learning workflow.
--   Apply data preprocessing and feature engineering techniques.
--   Train and evaluate supervised and unsupervised learning models.
--   Compare model performance using standard evaluation metrics.
--   Visualize datasets and prediction results.
--   Apply machine learning algorithms to real-world datasets.
-
-------------------------------------------------------------------------
-
-## Course
-
-**Course:** Machine Learning Laboratory (23CSE301)
+Coursework by [Ganath Avinash](https://github.com/Ganath-Avinash), B.Tech Computer Science, Amrita Vishwa Vidyapeetham, Chennai.
